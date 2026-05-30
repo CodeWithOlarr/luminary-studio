@@ -1088,16 +1088,39 @@ textarea:focus {
 
 /* MEDIA QUERY */
 @media (max-width: 400px) {
-  .stat-number {
-    font-size: 1.2rem;
+  .hero-title {
+    font-size: 2.2rem;
   }
 
-  .stat-label {
-    font-size: 0.65rem;
+  .hero-subtitle {
+    font-size: 0.9rem;
   }
 
   .hero-content {
-    padding-bottom: 14rem;
+    padding-top: 5rem;
+    padding-bottom: 16rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .stat-number {
+    font-size: 1.1rem;
+  }
+
+  .stat-label {
+    font-size: 0.6rem;
+  }
+
+  .stat-item {
+    padding: 1rem 0.5rem;
   }
 }
 
