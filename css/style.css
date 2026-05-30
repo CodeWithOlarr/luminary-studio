@@ -1087,6 +1087,21 @@ textarea:focus {
 }
 
 /* MEDIA QUERY */
+@media (max-width: 400px) {
+  .stat-number {
+    font-size: 1.2rem;
+  }
+
+  .stat-label {
+    font-size: 0.65rem;
+  }
+
+  .hero-content {
+    padding-bottom: 14rem;
+  }
+}
+
+
 @media (max-width: 768px) {
     #navbar {
         background: rgba(10, 10, 15, 0.95);
@@ -1097,6 +1112,14 @@ textarea:focus {
         opacity: 1;
     }
 
+    .hero-content{
+        padding-bottom: 12rem;
+    }
+
+    .hero-stats{
+        position: absolute;
+        bottom: 0;
+    }
 
 
 
