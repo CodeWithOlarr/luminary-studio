@@ -182,7 +182,7 @@ body {
     padding-top: var(--nav-height);
     max-width: 900px;
     padding-inline: 1.5rem;
-    padding-bottom: 8rem;
+    padding-bottom: clamp(10rem, 20vw, 8rem);
 }
 
 .hero-label {
